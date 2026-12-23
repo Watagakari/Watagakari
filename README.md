@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Watagakari
-- 👀 I’m interested in Games and math
-- 🌱 I’m currently learning in highschool
+- 👀 I’m interested in Games, Math, Data Science, and Machine Learning
+- 🌱 I’m currently learning in Brawijaya Univetsity
 - 💞️ I’m looking to collaborate on python
 - 📫 How to reach me putua2270@gmail.com
 
